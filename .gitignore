@@ -1,0 +1,20 @@
+# Ignorar no git pro Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Ignorar no git pro Virtual enviroment
+venv/
+# Ignorar no git pro Selenium
+*.log
+# Ignorar no git para reports
+report.html
+# Ignorar no gitpara OS
+.DS_Store
+Thumbs.db
+# Ignoorar no git paraIDE
+.vscode/
+.idea/
+
+
+
